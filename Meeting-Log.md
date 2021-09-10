@@ -4,13 +4,14 @@ _None_
 
 ### Meeting Summary
 **What have you done?**
-* text here
+* We discussed and wrote our project proposal.
 
 **What are you working on?**
-* text here
+* We are putting our project proposal on GitHub.
+* We are planning our project proposal presentation.
 
 **What do you plan to do next?**
-* text here
+* We are preparing the project proposal presentation.
 
 ### Duration
 60 minutes
