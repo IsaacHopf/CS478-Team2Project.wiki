@@ -1,8 +1,10 @@
 ### Overview
-text here
+The team plans to build an action-adventure, metroidvania-style video game. Metroidvania-style games take inspiration from Metroid and Castlevania which were popular action-adventure video games from the eighties. Thus, our game will feature two-dimensional, sidescrolling platform gameplay with some combat and exploration elements. It will be a game for users who enjoyed Metroid or Castlevania or users who enjoy action, adventure, platforming, or combat.
+
+The player will progress through a series of levels. In each level, the player will have to overcome several challenges that will range from difficult jumps to aggressive enemies. If the player fails these challenges they will lose a portion of their health. When the player loses all health, they fail the game and are redirected to the start.
 
 ### Requirements
-text here
+The game we are developing will be created using Unity. Unity is the best choice for our team because it uses C# which is a language all of us are familiar with, so it will help negate syntax errors in the development process. Unity is also available through Visual Studio which is an environment we all already have installed. This environment has the ability to ease the creation of 2D and 3D games, and we will be creating a 2D-style game. The endless amounts of textures with Unity will help the development process go as efficiently as possible. We will all have the appropriate software to develop the game. 
 
 ### Feasibility
-text here
+The benefit of making a metroidvania-style game is that it doesn’t have to be huge. It can be scaled down to meet our course objectives. We won’t be making a giant game. Instead, we will be making a simplified version of a classic genre. Unity uses C#, and every member of our team is proficient in the language. We are also confident that we can learn any new skills that we might need. We will have a lot of technical support at our disposal. Unity has been around since 2004 and there are thousands of tutorials and resources online that we can use. There are also YouTube tutorials that show how to build a metroidvania in Unity. However, there are some potential risks to consider. First, no member of our team has ever built something using Unity before. Second, collaboration could be difficult, especially since we are working with Unity. We will have to be careful not to overwrite each other’s code. Finally, building this game will require us to think creatively.
