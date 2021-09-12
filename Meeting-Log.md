@@ -1,3 +1,20 @@
+# September 12, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We discussed and started our project proposal presentation.
+
+**What are you working on?**
+* We are preparing our project proposal presentation.
+
+**What do you plan to do next?**
+* We will set up our development environment.
+
+### Duration
+40 minutes
+
 # September 10, 2021
 ### Absent
 _None_
@@ -11,7 +28,7 @@ _None_
 * We are planning our project proposal presentation.
 
 **What do you plan to do next?**
-* We are preparing the project proposal presentation.
+* We will prepare the project proposal presentation.
 
 ### Duration
 60 minutes
