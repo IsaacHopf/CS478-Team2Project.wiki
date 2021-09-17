@@ -1,3 +1,21 @@
+# September 17, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We worked on setting up our development environment.
+
+**What are you working on?**
+* We are finishing setting up our development environment.
+
+**What do you plan to do next?**
+* We will practice working in our development environment.
+* We will practice using Unity.
+
+### Duration
+60 minutes
+
 # September 12, 2021
 ### Absent
 _None_
