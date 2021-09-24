@@ -1,3 +1,20 @@
+# September 24, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We brainstormed user stories and priorities.
+
+**What are you working on?**
+* We are finishing the user stories.
+
+**What do you plan to do next?**
+* We will practice using Unity.
+
+### Duration
+60 minutes
+
 # September 17, 2021
 ### Absent
 _None_
