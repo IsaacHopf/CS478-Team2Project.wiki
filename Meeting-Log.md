@@ -1,3 +1,21 @@
+# October 1, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We brainstormed ideas for story and theme.
+* We selected an asset pack for the game.
+
+**What are you working on?**
+* We are thinking of story ideas that work with our assets.
+
+**What do you plan to do next?**
+* We will create our design documentation.
+
+### Duration
+60 minutes
+
 # September 24, 2021
 ### Absent
 _None_
