@@ -12,6 +12,7 @@ _None_
 
 **What do you plan to do next?**
 * We will create our design documentation.
+* We will practice using Unity.
 
 ### Duration
 60 minutes
