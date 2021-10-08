@@ -2,4 +2,4 @@
 
 
 # Class Diagram
-file:///C:/Users/happe/OneDrive/Pictures/classdiagram.PNGfile:///C:/Users/happe/OneDrive/Pictures/classdiagram.PNG
+https://lucid.app/publicSegments/view/188cfd71-f37b-4211-9cd2-7aca290753eb
