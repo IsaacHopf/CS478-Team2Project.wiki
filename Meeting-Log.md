@@ -1,3 +1,22 @@
+# October 8, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We determined our base storyline.
+* We created our Component Diagram and Class Diagram.
+
+**What are you working on?**
+* We are thinking of a name for our game.
+* We are preparing for implementation.
+
+**What do you plan to do next?**
+* We will practice using Unity.
+
+### Duration
+100 minutes
+
 # October 1, 2021
 ### Absent
 _None_
