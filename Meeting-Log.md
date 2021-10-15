@@ -16,7 +16,7 @@ _None_
 * We will practice using Unity.
 
 ### Duration
-100 minutes
+90 minutes
 
 # October 8, 2021
 ### Absent
