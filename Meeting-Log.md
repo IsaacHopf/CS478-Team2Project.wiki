@@ -1,3 +1,23 @@
+# October 15, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We started setting up tile palettes so that we can begin coding.
+* We ensured everyone could git pull correctly.
+* We assigned work for the week.
+
+**What are you working on?**
+* We are coding.
+
+**What do you plan to do next?**
+* We will plan our work.
+* We will practice using Unity.
+
+### Duration
+100 minutes
+
 # October 8, 2021
 ### Absent
 _None_
