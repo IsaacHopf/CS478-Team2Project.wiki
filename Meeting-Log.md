@@ -1,3 +1,28 @@
+# October 22, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We streamlined our GIT process with a .gitignore file.
+* We started developing our project:
+   * Player movement code
+   * Main menu
+   * Tutorial level
+
+**What are you working on?**
+* We are continuing to code:
+   * Player combat code
+   * Death and checkpoints
+   * Enemy movement/combat code
+
+**What do you plan to do next?**
+* We will plan our work.
+* We will practice using Unity.
+
+### Duration
+60 minutes
+
 # October 15, 2021
 ### Absent
 _None_
