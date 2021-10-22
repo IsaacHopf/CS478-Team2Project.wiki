@@ -11,7 +11,7 @@ _None_
    * Tutorial level
 
 **What are you working on?**
-* We are continuing to code:
+* We are continuing to develop:
    * Player combat code
    * Death and checkpoints
    * Enemy movement/combat code
