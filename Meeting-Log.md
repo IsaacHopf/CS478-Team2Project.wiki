@@ -1,3 +1,23 @@
+# October 29, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We continued developing our project.
+* We planned our Phase I presentation.
+
+**What are you working on?**
+* We are creating and practicing our Phase I presentation.
+* We are continuing to develop.
+
+**What do you plan to do next?**
+* We will plan our work.
+* We will practice using Unity.
+
+### Duration
+60 minutes
+
 # October 22, 2021
 ### Absent
 _None_
