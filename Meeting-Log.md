@@ -1,3 +1,23 @@
+# November 12, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We reviewed our progress.
+* We planned our work for next week.
+* We continued developing our project.
+
+**What are you working on?**
+* We are developing.
+
+**What do you plan to do next?**
+* We will develop.
+* We will practice using Unity.
+
+### Duration
+60 minutes
+
 # November 5, 2021
 ### Absent
 _None_
