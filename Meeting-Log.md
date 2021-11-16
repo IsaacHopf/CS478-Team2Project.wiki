@@ -14,7 +14,7 @@ _None_
 * We will develop.
 
 ### Duration
-45 minutes
+60 minutes
 
 # November 12, 2021
 ### Absent
