@@ -1,3 +1,21 @@
+# November 19, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We discussed our progress.
+* We discussed what we could work on next.
+
+**What are you working on?**
+* We are developing.
+
+**What do you plan to do next?**
+* We will develop.
+
+### Duration
+15 minutes
+
 # November 15, 2021
 ### Absent
 _None_
