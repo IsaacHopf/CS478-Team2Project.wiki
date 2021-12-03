@@ -1,3 +1,22 @@
+# December 3, 2021
+### Absent
+_None_
+
+### Meeting Summary
+**What have you done?**
+* We discussed our progress.
+* We discussed final additions and changes.
+
+**What are you working on?**
+* We finishing the project.
+* We are preparing for our Phase II Presentation.
+
+**What do you plan to do next?**
+* We will finalize the game.
+
+### Duration
+60 minutes
+
 # November 26, 2021
 ### Absent
 _None_
